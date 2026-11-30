@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d3c5f">
+  <meta name="description" content="Interactive revision for Warwick EC204 Microeconomics 2.">
+  <title>EC204 Revision</title>
+  <link rel="icon" sizes="128x128" href="assets/warwick-econsoc-tab.png" type="image/png">
+  <link rel="stylesheet" href="revision.48994f886792.min.css">
+  <script defer src="revision.7a7da3124221.min.js"></script>
+</head>
+<body>
+  <svg class="crest-definitions" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Lift the white lettering and illustration from the Society's original blue crest. -->
+      <filter id="crest-lettering" color-interpolation-filters="sRGB">
+        <feColorMatrix values="1.65 0 0 0 -.55  1.65 0 0 0 -.55  1.65 0 0 0 -.55  0 0 0 1 0"/>
+      </filter>
+      <filter id="crest-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".19 .24" numOctaves="2" seed="7"/>
+        <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  5 0 0 0 -2.67"/>
+      </filter>
+      <mask id="crest-plate" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200" style="mask-type:luminance">
+        <image href="assets/warwick-econsoc.png" x="9" y="9" width="182" height="182" filter="url(#crest-lettering)"/>
+        <g fill="none" stroke="white">
+          <circle cx="100" cy="100" r="96" stroke-width="3.4" stroke-dasharray="173 3 88 1.5 201 3 130 4"/>
+          <ellipse cx="99.7" cy="100.5" rx="90.8" ry="91.3" stroke-width="1.4" stroke-dasharray="288 4 174 1 106 2"/>
+        </g>
+        <rect width="200" height="200" opacity=".50" filter="url(#crest-grain)"/>
+      </mask>
+      <symbol id="econsoc-stamp" viewBox="0 0 200 200">
+        <rect width="200" height="200" fill="currentColor" mask="url(#crest-plate)"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div id="app"></div>
+  <dialog id="studio-dialog" aria-labelledby="studio-title"></dialog>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript>This revision app needs JavaScript to run.</noscript>
+</body>
+</html>
